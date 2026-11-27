@@ -19,7 +19,7 @@ const path=require('path');
     near("Dette 2030 statu quo (comité d'experts ≈ 130)",sq.debt[y(2030)],126,135);
     near("Dette 2036 statu quo (Commission 144, Haut-commissariat 140 en 2035, à taux stables)",sq.debt[y(2036)],140,156);
     near("OAT 10 ans 2027",BASE0.mktReal+sq.infl[y(2027)]+sq.spread[y(2027)],4.6,5.4);
-    near("Croissance 2026-2028, budget 2027 compris (Banque de France 0,4/0,9/1,2 ; OFCE 2027 : 0,5)",(sq.growth[1]+sq.growth[2]+sq.growth[3])/3,0.6,1.0);
+    near("Croissance 2026-2028, budget 2027 compris (Banque de France 0,4/0,9/1,2 ; OFCE 2027 : 0,5 ; Insee 27/11/2026 : acquis 2026 de 0,1)",(sq.growth[1]+sq.growth[2]+sq.growth[3])/3,0.5,1.0);
     // efforts retenus publiés (README et Méthode)
     const eff={melenchon:-1.9,lepen:0.1,philippe:-0.2,glucksmann:-2.0,retailleau:0.3,attal:-0.8,lisnard:-2.8};
     for(const id in eff) near("Effort retenu "+id,r[id].progFull,eff[id]-0.1,eff[id]+0.1);
