@@ -672,7 +672,7 @@ function fillSenior(res){
       <td class="sep">${fmt(w)} %</td>`;
     tb.appendChild(tr);}
 }
-const AGETXT={statu:"64 ans (réforme de 2023)",gov:"Inchangé dans le budget 2027",melenchon:"60 ans, 40 annuités",lepen:"60 à 62 ans selon l'âge d'entrée au travail",philippe:"65 ans, 45 annuités",glucksmann:"62 ans, adapté à la pénibilité",retailleau:"63 ans avec décote, taux plein à 65 ans",attal:"Plus d'âge légal : durée de cotisation, décote et surcote renforcées",lisnard:"65 ans ; capitalisation obligatoire progressive, pensions gelées au-dessus de 2 200 €"};
+const AGETXT={statu:"64 ans (réforme de 2023)",gov:"Inchangé dans le budget 2027",melenchon:"60 ans, 40 annuités",lepen:"60 à 62 ans selon l'âge d'entrée au travail",philippe:"65 ans, 45 annuités",glucksmann:"62 ans, adapté à la pénibilité",retailleau:"63 ans avec décote, taux plein à 65 ans",attal:"Plus d'âge légal : durée de cotisation, décote et surcote renforcées",lisnard:"65 ans ; capitalisation obligatoire progressive, pensions gelées au-dessus de 2 000 €"};
 function buildBandSel(){
   const s=document.getElementById("bandSel"); if(!s) return;
   s.innerHTML=`<option value="none">Aucune</option>`+CANDS.map(p=>`<option value="${p.id}">${p.name}</option>`).join("");
@@ -731,7 +731,7 @@ function fillEco(res){
     tb.appendChild(tr);}
 }
 const NOTES=["A+","A","A−","BBB+","BBB","BBB−","BB+","BB"];
-const EU25=[["Grèce",146.1],["Italie",137.1],["France",115.6],["Belgique",107.9],["Espagne",100.7],["Portugal",89.7],["Allemagne",63.5]];
+const EU25=[["Grèce",146.1],["Italie",137.1],["France",115.7],["Belgique",107.9],["Espagne",100.7],["Portugal",89.7],["Allemagne",63.5]];
 const ART={"Grèce":"la Grèce","Italie":"l'Italie","Belgique":"la Belgique","Espagne":"l'Espagne","Portugal":"le Portugal","Allemagne":"l'Allemagne"};
 function placeDebt(v){const o=EU25.filter(x=>x[0]!=="France");const above=o.filter(x=>x[1]>v);if(!above.length)return "au-dessus de la Grèce aujourd'hui (146 %)";const a=above[above.length-1];const below=o.find(x=>x[1]<=v);return below?`entre ${ART[below[0]]} (${fmt(below[1],0)} %) et ${ART[a[0]]} (${fmt(a[1],0)} %) aujourd'hui`:`sous ${ART[a[0]]} aujourd'hui (${fmt(a[1],0)} %)`;}
 function fillIntl(res){
